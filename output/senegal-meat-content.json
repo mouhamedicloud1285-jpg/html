@@ -1,0 +1,176 @@
+{
+  "topic": "building sustainable future in meat industry in Senegal, background solution and trades-off",
+  "palette": "savanna",
+  "slides": [
+    {
+      "index": 1,
+      "archetype": "A",
+      "title": "Senegal's Meat Industry: Building a Sustainable Future",
+      "subtitle": "Navigating the Supply-Demand Imbalance, Key Solutions & Trade-offs",
+      "body": "Diagne Mouhamed  |  Master Student, Kyushu University",
+      "speaker_notes": "Welcome. This deck covers the protein gap, production constraints, proven interventions and their trade-offs."
+    },
+    {
+      "index": 2,
+      "archetype": "B",
+      "title": "A Widening Protein Gap",
+      "stat": {
+        "value": "320 619 t",
+        "label": "Total national meat production in 2022 (DAPSA) — yet demand still outpaces supply"
+      },
+      "body": "Rapid urbanisation, rising incomes and shifting dietary preferences are pushing meat consumption upward while domestic production struggles to keep pace.",
+      "speaker_notes": "Open with the headline number to ground the audience in scale."
+    },
+    {
+      "index": 3,
+      "archetype": "C",
+      "title": "Three Root Causes of the Imbalance",
+      "columns": [
+        {
+          "heading": "Extensive Pastoralism",
+          "body": "Livestock rely on natural rangeland with no supplementary feeding, yielding low output per animal and high sensitivity to climate shocks."
+        },
+        {
+          "heading": "Disease Burden",
+          "body": "Bovine TB, cysticercosis and distomatosis reduce herd productivity, raise mortality rates and erode consumer confidence in local meat."
+        },
+        {
+          "heading": "Cold-Chain Gaps",
+          "body": "Post-slaughter losses due to inadequate refrigeration and ageing abattoir infrastructure limit effective supply reaching urban markets."
+        }
+      ],
+      "speaker_notes": "Three structural causes — not random shocks — require structural solutions."
+    },
+    {
+      "index": 4,
+      "archetype": "D",
+      "title": "Protein Consumption by Source (Senegal, 2020–2021)",
+      "chart": {
+        "type": "bar",
+        "title": "Animal Protein Contribution (% of total animal protein intake)",
+        "labels": ["Fish & Seafood", "Poultry", "Beef & Veal", "Small Ruminants", "Dairy", "Other"],
+        "values": [43, 18, 16, 10, 9, 4]
+      },
+      "speaker_notes": "Fish dominates at 43 % but is under pressure from overfishing and export competition."
+    },
+    {
+      "index": 5,
+      "archetype": "E",
+      "title": "Policy Milestones & Reform Timeline",
+      "timeline": [
+        {
+          "label": "2017–2021",
+          "description": "Dairy output grows 15.2 % to 280.6 M litres; yet 33 745 t still imported in 2024."
+        },
+        {
+          "label": "2021",
+          "description": "Poultry consumption hits 7.95 kg/cap — an all-time high and +7 % YoY (FAOSTAT)."
+        },
+        {
+          "label": "2022",
+          "description": "DAPSA records 320 619 t total meat output. Poultry slaughter tripled over 15 years."
+        },
+        {
+          "label": "2024",
+          "description": "USDA GAIN report: genetic improvement programmes for cattle, sheep & goats launched."
+        },
+        {
+          "label": "2025+",
+          "description": "First pig-feed factory planned in Casamance; regional cold-chain investment pipeline."
+        }
+      ],
+      "speaker_notes": "Positive momentum exists — the sector is not static."
+    },
+    {
+      "index": 6,
+      "archetype": "G",
+      "title": "Intensification vs. Pastoral Tradition",
+      "left": {
+        "heading": "Industrial Intensification",
+        "bullets": [
+          "Higher yield per animal — more output on less land",
+          "Easier disease surveillance and biosecurity",
+          "Enables cold-chain & traceability integration",
+          "Risk: high upfront capital; feed import dependency"
+        ]
+      },
+      "right": {
+        "heading": "Improved Extensive Systems",
+        "bullets": [
+          "Preserves pastoralist livelihoods and cultural identity",
+          "Lower input cost; resilient to supply-chain shocks",
+          "Enables sustainable rangeland management",
+          "Risk: slower yield gains; harder to regulate"
+        ]
+      },
+      "speaker_notes": "Neither path is obviously superior — the ideal is a hybrid approach."
+    },
+    {
+      "index": 7,
+      "archetype": "H",
+      "title": "A Five-Step Value-Chain Upgrade Roadmap",
+      "steps": [
+        {
+          "label": "Genetics",
+          "description": "Deploy improved cattle, sheep & goat breeds to raise meat yield per head."
+        },
+        {
+          "label": "Feed Supply",
+          "description": "Build local feed mills (e.g. Casamance pig-feed factory) to reduce import reliance."
+        },
+        {
+          "label": "Veterinary",
+          "description": "Strengthen disease surveillance for TB, cysticercosis & distomatosis nationwide."
+        },
+        {
+          "label": "Slaughter & Cold-Chain",
+          "description": "Modernise abattoirs (SOGAS model); expand refrigerated transport to urban hubs."
+        },
+        {
+          "label": "Traceability",
+          "description": "Deploy animal-ID systems to improve food safety, market trust & export potential."
+        }
+      ],
+      "speaker_notes": "Each step is interdependent — skipping cold-chain undermines genetics gains."
+    },
+    {
+      "index": 8,
+      "archetype": "I",
+      "title": "Key Metrics Snapshot",
+      "kpis": [
+        {
+          "value": "69.9 g/day",
+          "label": "Per capita protein intake (FAO 2020)"
+        },
+        {
+          "value": "43 %",
+          "label": "Share of animal protein from fish (at risk)"
+        },
+        {
+          "value": "7.95 kg",
+          "label": "Poultry per capita (2021 record high)"
+        }
+      ],
+      "body": "Despite above-average West African protein intake (65.6 g/day regional avg), Senegal lags the global mean of 80+ g/day. Structural reforms targeting the livestock value chain are the primary lever for closing this gap sustainably — particularly as fish stocks face increasing pressure.",
+      "speaker_notes": "Numbers tell the story: fish risk + poultry opportunity + intake gap."
+    },
+    {
+      "index": 9,
+      "archetype": "F",
+      "title": "The Equity Dimension",
+      "quote": {
+        "text": "Urban households spend a significant share of monthly income on beef alone — making protein affordability a social-equity issue, not just a supply challenge.",
+        "attribution": "USDA GAIN Report SG2024-0007, FAS Dakar"
+      },
+      "speaker_notes": "Equity framing: solutions must be affordable, not just productive."
+    },
+    {
+      "index": 10,
+      "archetype": "K",
+      "title": "Thank You",
+      "cta": "Invest in the full value chain — from genetics to cold-chain — while preserving pastoral livelihoods to build a protein system that is both productive and equitable.",
+      "body": "Diagne Mouhamed  |  Kyushu University  |  mouhamedicloud1285@gmail.com",
+      "speaker_notes": "Close with the integrated call-to-action and contact details."
+    }
+  ]
+}
